@@ -219,7 +219,9 @@ h2::after { color: var(--point); font: 500 11px ui-monospace, monospace; }
 .neo-gameplay img { width: calc((100% - 20px) / 3); border: 2px solid #45415b; border-radius: 8px; }
 .neo-gameplay img:nth-child(2) { margin-top: 24px; }
 .skills-container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 26px; }
-.skill-box { padding: 22px 0; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.8; }
+#section-skills > h2 { margin-bottom: 0; }
+.skill-box:nth-child(n+3) { border-top: 1px solid var(--line); }
+.skill-box { padding: 22px 0; font-size: 14px; line-height: 1.8; }
 .skill-box b { display: block; margin-bottom: 10px; color: var(--muted); font: 600 12px/1.6 ui-monospace, monospace; }
 .portfolio-footer { padding: 32px 0 0; color: var(--muted); font-size: 12px; text-align: center; }
 /* A reserved dock row keeps the capsule clear of content and keyboard focus. */
@@ -321,6 +323,7 @@ h2::after { color: var(--point); font: 500 11px ui-monospace, monospace; }
     .neo-gameplay { gap: 10px; }
     .toy-role-list { font-size: 15px; }
     .skills-container { grid-template-columns: 1fr; }
+    .skill-box:nth-child(2) { border-top: 1px solid var(--line); }
     .skill-box { font-size: 15px; }
     .bottom-nav { margin: 8px 10px; padding: 5px; gap: 4px; border-radius: 21px; }
     .bottom-nav__btn { flex-direction: column; gap: 5px; min-height: 52px; padding: 5px 3px; border-radius: 15px; }
