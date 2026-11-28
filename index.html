@@ -12,7 +12,7 @@
     <link rel="canonical" href="https://nyhoon.github.io/my-portfolio/">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="css/portfolio.css?v=20261027-profile">
-    <link rel="stylesheet" href="css/readability.css">
+    <link rel="stylesheet" href="css/readability.css?v=career-layout-2">
 </head>
 <body class="reading-comfort">
 <a class="skip-link" href="#portfolio-top">본문으로 건너뛰기</a>
@@ -58,18 +58,15 @@
                 </header>
 
                 <section id="section-about">
-                    <h2>주요 경험</h2>
-                    <div class="about-grid">
-                        <div class="about-card"><div class="about-content"><strong>Android 실무</strong><br>제조·물류 앱의 OCR·블루투스 연동, KT 안심박스의 단말 제어, Dooray!의 메일·파일 기능을 담당했습니다.</div></div>
-                        <div class="about-card"><div class="about-content"><strong>1인 출시·운영 · 알뜰한끼</strong><br>AI 코딩 도구를 활용해 Flutter 앱에 Supabase를 연동하고 양대 스토어에 출시했습니다. 웹에서 레시피 게시를 검토하고 푸시 알림을 예약합니다.</div></div>
-                        <div class="about-card"><div class="about-content"><strong>NeoFall · Google Play 1,000+ 다운로드</strong><br>자이로 센서로 조작하는 아케이드 게임을 혼자 기획·개발해 출시했습니다. 온라인 랭킹과 인앱 결제를 구현했습니다.</div></div>
-                        <div class="about-card"><div class="about-content"><strong>AI 기능 구현 · PocoPet</strong><br>Gemini API로 펫과의 대화를 구현하고, 모호한 요청을 해석해 앱 실행이나 알림 예약으로 연결했습니다.</div></div>
-                    </div>
+                    <h2>경력 요약</h2>
+                    <div class="career-overview"><div class="career-summary contract"><h3>프리랜서 프로젝트</h3><p>2024.07–2026.10 · 3곳</p><ul><li><b>삼성전자</b><span>제조·물류 앱 OCR 및 장비 통신</span></li><li><b>NHN</b><span>Dooray! 메일·첨부파일·드라이브</span></li><li><b>KT DS</b><span>안심박스 단말 제어 및 운영</span></li></ul></div>
+<div class="career-summary staff"><h3>정규직 경력</h3><p>2019.12–2024.05 · 5곳</p><ul><li><b>뷰라운드</b><span>골프 매칭 앱·키오스크</span></li><li><b>일동제약 후다닥</b><span>비대면 진료·건강 앱</span></li><li><b>오비이랩</b><span>BLE 뇌 활성도 측정·시각화</span></li><li><b>유니메오</b><span>간병 매칭·영상 상담</span></li><li><b>2DM</b><span>자판기 제어·스마트오더</span></li></ul></div></div>
+                    <p class="career-personal"><strong>개인 프로젝트</strong>　알뜰한끼 양대 스토어 출시·웹 운영, NeoFall Google Play 1,000+ 다운로드, PocoPet Gemini 대화 기능 구현</p>
                 </section>
 
                 <section id="section-experience">
-                    <h2>경력</h2>
-                    <h3>프리랜서 프로젝트</h3>
+                    <h2>상세 경력</h2>
+                    <div class="career-band contract"><h3>프리랜서 프로젝트</h3><span>2024.07–2026.10 · 3곳</span></div>
                     <div class="experience-wrapper">
                         <div class="company-group active">
                             <div class="company-info">
@@ -138,7 +135,7 @@
 
                     </div>
 
-                    <h3>정규직 경력</h3>
+                    <div class="career-band staff"><h3>정규직 경력</h3><span>2019.12–2024.05 · 5곳</span></div>
                     <div class="experience-wrapper">
                         <div class="company-group">
                             <div class="company-info">
@@ -386,7 +383,7 @@
                                 <span class="tech-tag">GEMINI API</span><span class="tech-tag">OVERLAY</span>
                             </div>
                         </div>
-                        <details><summary>기타 개인 프로젝트 보기</summary>
+                        <h3 class="other-projects-title">기타 개인 프로젝트</h3>
                         <div class="project-card">
                             <div class="project-title" role="heading" aria-level="3">주식 자동매매 앱 <span class="badge outline">Fin-Tech</span></div>
                             <div style="font-size: 0.8rem; color: var(--m3-outline); margin: 4px 0;">한국투자증권 Open API 연동</div>
@@ -411,7 +408,7 @@
                             <p style="font-size: 0.85rem;">실시간으로 코인을 분석하여 웹훅을 통해 자동매매 및 봇 자동 알림, 텔레그램으로 서버와 봇 및 제어 프로그램</p>
                             <div class="tech-tags"><span class="tech-tag">PYTHON</span><span class="tech-tag">WEBHOOK</span><span class="tech-tag">TELEGRAM BOT</span></div>
                         </div>
-                        </details>
+
                     </div>
                 </section>
                 <section id="section-skills">
@@ -437,7 +434,7 @@
             </a>
             <a class="bottom-nav__btn" data-section="section-about" href="#section-about">
                 <span class="bottom-nav__icon" aria-hidden="true"><img src="assets/icons/user-round.svg" alt="" width="21" height="21"></span>
-                <span class="bottom-nav__label">소개</span>
+                <span class="bottom-nav__label">요약</span>
             </a>
             <a class="bottom-nav__btn" data-section="section-experience" href="#section-experience">
                 <span class="bottom-nav__icon" aria-hidden="true"><img src="assets/icons/briefcase-business.svg" alt="" width="21" height="21"></span>
