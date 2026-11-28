@@ -49,3 +49,34 @@ h2 { font-weight: 700; letter-spacing: -.3px; }
     .badge, .tech-tag { font-size: 11px; }
     .bottom-nav__label { font-size: 12px; }
 }
+
+/* Career overview and employment history */
+.contract { --career-ink: #193f76; --career-tint: #edf3fb; }
+.staff { --career-ink: #145243; --career-tint: #eaf5ef; }
+#section-about > h2, #section-experience > h2 { margin: 0 0 16px; padding: 0; border: 0; }
+#section-about > h2::after, #section-experience > h2::after { content: none; }
+.career-overview { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.career-summary { background: var(--career-tint); padding: 20px; border-radius: 12px; }
+.career-summary h3, .career-summary p { margin: 0; color: var(--career-ink); }
+.career-summary h3 { font-size: 19px; }
+.career-summary p { margin-top: 4px; font-size: 14px; }
+.career-summary ul { display: grid; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+.career-summary li { display: grid; grid-template-columns: minmax(6em, auto) 1fr; gap: 8px; font-size: 14px; line-height: 1.55; }
+.career-personal { margin: 16px 0 0; font-size: 15px; line-height: 1.65; }
+.career-band { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; padding: 16px 20px; border-radius: 10px; background: var(--career-ink); color: #fff; }
+.career-band h3 { margin: 0; color: inherit; font-size: clamp(21px, 3vw, 27px); line-height: 1.35; }
+.career-band span { font-size: 14px; }
+.experience-wrapper + .career-band { margin-top: 36px; }
+.experience-wrapper { padding-top: 20px; }
+.experience-wrapper .company-group { margin: 0; padding: 0; border: 0; row-gap: 12px; }
+.experience-wrapper .company-group + .company-group { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+.experience-wrapper .company-group > .project-card { margin: 0; }
+.other-projects-title { grid-column: 1 / -1; margin: 12px 0 0; }
+@media (max-width: 600px) {
+    .career-overview { grid-template-columns: 1fr; gap: 12px; }
+    .career-summary, .career-band { padding: 16px; }
+    .experience-wrapper .project-card + .project-card { margin-top: 12px; }
+}
+@media print {
+    .career-band { background: white; color: var(--career-ink); border-left: 5px solid currentColor; break-after: avoid; }
+}
